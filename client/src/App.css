@@ -1,0 +1,130 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.navbar {
+  background: #1e3a8a;
+  color: white;
+  padding: 18px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar h2 {
+  color: white;
+  margin: 0;
+}
+
+.navbar div {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #bfdbfe;
+}
+
+.container {
+  width: 80%;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.home {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+h1 {
+  color: #1e3a8a;
+}
+
+h2 {
+  color: #2563eb;
+}
+
+form {
+  width: 350px;
+  max-width: 85%;
+  margin: 20px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px #ccc;
+  box-sizing: border-box;
+}
+
+input,
+select,
+textarea {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px auto;
+  width: 60%;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #ccc;
+}
+
+.dashboard {
+  margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar div {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .container {
+    width: 95%;
+  }
+
+  .card {
+    width: 85%;
+  }
+
+  .home {
+    padding: 60px 15px;
+  }
+}
